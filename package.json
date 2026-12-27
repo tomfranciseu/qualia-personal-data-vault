@@ -22,6 +22,14 @@
     "dev:vault-api": "npm run dev -w @qualia/vault-api",
     "postinstall": "prisma generate"
   },
+  "overrides": {
+    "@prisma/config": {
+      "effect@3.20.0": "3.22.6"
+    },
+    "prisma": {
+      "mysql2@3.24.4": "3.27.0"
+    }
+  },
   "devDependencies": {
     "@google-cloud/storage": "^9.0.0",
     "@types/node": "^26.6.6",
